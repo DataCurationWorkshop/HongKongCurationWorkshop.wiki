@@ -1,7 +1,7 @@
 Useful links + Resources: 
 
 - Use cases for publishing data on the web from W3 [link](http://www.w3.org/TR/dwbp-ucr/)
-- Tabular data and metadata on the wab [link](http://www.w3.org/TR/2014/WD-tabular-data-model-20140710/#locating-metadata)
+- Tabular data and metadata on the web [link](http://www.w3.org/TR/2014/WD-tabular-data-model-20140710/#locating-metadata)
 
 Institutions: 
 - UC3 [link](http://www.cdlib.org/services/uc3/)
