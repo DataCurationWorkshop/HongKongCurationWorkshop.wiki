@@ -17,6 +17,6 @@ Put all images in an `image` file in repo.
 
 **Filenaming Convention**
 
-Day.Module_ModuleType
+Day.Module_ModuleType <br>
 e.g. 1.1_Lecture ; 0.Introduction
 
