@@ -16,6 +16,7 @@ Use APA style.
 Put all images in an `image` file in repo. 
 
 **Filenaming Convention**
+
 Day.Module_ModuleType
 e.g. 1.1_Lecture ; 0.Introduction
 
