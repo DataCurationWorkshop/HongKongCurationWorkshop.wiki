@@ -12,3 +12,6 @@ Humanities:
 - DH Data Curation Guide [link](http://guide.dhcuration.org/index.html)
 - DH Data Curation Institutes [link](http://www.dhcuration.org/)
 
+Sciences:
+- Site Based Data Curation Guide [link] (https://sitebaseddatacuration.wordpress.com/)
+
