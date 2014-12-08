@@ -2,6 +2,7 @@ Useful links + Resources:
 
 - Use cases for publishing data on the web from W3 [link](http://www.w3.org/TR/dwbp-ucr/)
 - Tabular data and metadata on the web [link](http://www.w3.org/TR/2014/WD-tabular-data-model-20140710/#locating-metadata)
+- Linked data in libraries use case: https://wiki.duraspace.org/display/ld4l/LD4L+Use+Cases
 
 Institutions: 
 - UC3 [link](http://www.cdlib.org/services/uc3/)
