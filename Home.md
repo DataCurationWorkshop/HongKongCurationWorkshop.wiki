@@ -15,6 +15,7 @@ Humanities:
 
 Sciences:
 - Site Based Data Curation Guide [link] (https://sitebaseddatacuration.wordpress.com/)
+- NEON data skillz [Link](http://neondataskills.org/)
 
 Open Data + Publishing
 - How to publish data [link](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CCAQFjAA&url=http%3A%2F%2Fblogs.nature.com%2Fnaturejobs%2F2014%2F12%2F04%2Fhow-to-publish-your-data-in-a-data-journal&ei=j_SOVL2mK5L2yQS3w4KoDA&usg=AFQjCNHzsg095bMx3mSAcNUCFVOBMPmk_g&sig2=Au8RAYUruy-p6jNn_0fLUQ&bvm=bv.81828268,d.aWw)
