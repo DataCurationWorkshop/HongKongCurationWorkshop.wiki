@@ -16,8 +16,14 @@ Humanities:
 Sciences:
 - Site Based Data Curation Guide [link] (https://sitebaseddatacuration.wordpress.com/)
 - NEON data skillz [Link](http://neondataskills.org/)
+- Data ONE resources and best practices [link](https://www.dataone.org/best-practices)
 
 Open Data + Publishing
 - How to publish data [link](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CCAQFjAA&url=http%3A%2F%2Fblogs.nature.com%2Fnaturejobs%2F2014%2F12%2F04%2Fhow-to-publish-your-data-in-a-data-journal&ei=j_SOVL2mK5L2yQS3w4KoDA&usg=AFQjCNHzsg095bMx3mSAcNUCFVOBMPmk_g&sig2=Au8RAYUruy-p6jNn_0fLUQ&bvm=bv.81828268,d.aWw)
 - Editorial [link](http://link.springer.com/article/10.1007/s10961-014-9375-6/fulltext.html) 
 - Cost of making data reusable [Link](http://brunalab.org/blog/2014/09/04/the-opportunity-cost-of-my-openscience-was-35-hours-690/)
+- Intellectual property in e-Science: Burk, D. L. (2007). Intellectual Property in the Context of e-Science. Journal of Computer-Mediated Communication, 12(2), 600–617. doi:10.1111/j.1083-6101.2007.00340.x
+Davis, H., & Vickery, J. (2007). 
+
+Data librarianship
+- Datasets, a Shift in the Currency of Scholarly Communication: Implications for Library Collections and Acquisitions. Serials Review, 33(1), 26–32. doi:10.1016/j.serrev.2006.11.004
