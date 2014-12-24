@@ -5,6 +5,10 @@ Useful links + Resources:
 - Linked data in libraries use case: https://wiki.duraspace.org/display/ld4l/LD4L+Use+Cases
 - Prov-O presentation and use cases: http://www.slideshare.net/dgarijo/provo-tutorial-dc2013-conference
 
+Open data lecture:
+- OKHD: http://opendatahk.com/working-groups/science/
+- What does open collaboration look like: http://www.scfbm.org/content/8/1/7/figure/F3?highres=y
+
 Institutions: 
 - UC3 [link](http://www.cdlib.org/services/uc3/)
 - Illinois [No web presence?]
