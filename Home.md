@@ -1,3 +1,5 @@
+- Weber & Wickett DC class [link](https://courses.lis.illinois.edu/course/view.php?id=1794)
+
 Useful links + Resources: 
 
 - Use cases for publishing data on the web from W3 [link](http://www.w3.org/TR/dwbp-ucr/)
