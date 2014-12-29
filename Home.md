@@ -4,6 +4,7 @@ Useful links + Resources:
 - Tabular data and metadata on the web [link](http://www.w3.org/TR/2014/WD-tabular-data-model-20140710/#locating-metadata)
 - Linked data in libraries use case: https://wiki.duraspace.org/display/ld4l/LD4L+Use+Cases
 - Prov-O presentation and use cases: http://www.slideshare.net/dgarijo/provo-tutorial-dc2013-conference
+- Schema.org use case from NSIDC: http://tw.rpi.edu/web/node/3570
 
 Open data lecture:
 - OKHD: http://opendatahk.com/working-groups/science/
