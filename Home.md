@@ -2,6 +2,7 @@
 - Salo [for data management](http://www.slideshare.net/cavlec/digital-preservation-and-institutional-repositories)
 - Slides and content from DHDC institutes [Link](http://www.dhcuration.org/institute/schedule/)
 Useful links + Resources: 
+- Data Governance workshop report [Link](https://wiki.creativecommons.org/Data_governance_workshop)
 
 - Use cases for publishing data on the web from W3 [link](http://www.w3.org/TR/dwbp-ucr/)
 - Tabular data and metadata on the web [link](http://www.w3.org/TR/2014/WD-tabular-data-model-20140710/#locating-metadata)
