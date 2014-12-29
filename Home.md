@@ -1,9 +1,9 @@
 - Weber & Wickett DC class [link](https://courses.lis.illinois.edu/course/view.php?id=1794)
 - Salo [for data management](http://www.slideshare.net/cavlec/digital-preservation-and-institutional-repositories)
 - Slides and content from DHDC institutes [Link](http://www.dhcuration.org/institute/schedule/)
+
 Useful links + Resources: 
 - Data Governance workshop report [Link](https://wiki.creativecommons.org/Data_governance_workshop)
-
 - Use cases for publishing data on the web from W3 [link](http://www.w3.org/TR/dwbp-ucr/)
 - Tabular data and metadata on the web [link](http://www.w3.org/TR/2014/WD-tabular-data-model-20140710/#locating-metadata)
 - Linked data in libraries use case: https://wiki.duraspace.org/display/ld4l/LD4L+Use+Cases
@@ -12,6 +12,7 @@ Useful links + Resources:
 - dataCite example: http://schema.datacite.org/meta/kernel-3/example/datacite-example-dataset-v3.0.xml
 - dataCite use case: http://rdm.c4dm.eecs.qmul.ac.uk/content/dspace-metadata-schemas-and-data-submission 
 - The trouble with triplets in Biodiversity (good example of prov problems in DC)[Link](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0114069)
+- DOIs are not enough (Rod Page article) [Link](http://iphylo.blogspot.com/2014/05/dois-are-not-enough.html)
 
 Open data lecture:
 - OKHD: http://opendatahk.com/working-groups/science/
