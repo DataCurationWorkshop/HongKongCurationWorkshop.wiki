@@ -5,6 +5,8 @@ Useful links + Resources:
 - Linked data in libraries use case: https://wiki.duraspace.org/display/ld4l/LD4L+Use+Cases
 - Prov-O presentation and use cases: http://www.slideshare.net/dgarijo/provo-tutorial-dc2013-conference
 - Schema.org use case from NSIDC: http://tw.rpi.edu/web/node/3570
+- dataCite example: http://schema.datacite.org/meta/kernel-3/example/datacite-example-dataset-v3.0.xml
+- dataCite use case: http://rdm.c4dm.eecs.qmul.ac.uk/content/dspace-metadata-schemas-and-data-submission 
 
 Open data lecture:
 - OKHD: http://opendatahk.com/working-groups/science/
