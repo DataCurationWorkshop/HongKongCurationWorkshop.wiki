@@ -1,5 +1,6 @@
 - Weber & Wickett DC class [link](https://courses.lis.illinois.edu/course/view.php?id=1794)
-
+- Salo [for data management](http://www.slideshare.net/cavlec/digital-preservation-and-institutional-repositories)
+- Slides and content from DHDC institutes [Link](http://www.dhcuration.org/institute/schedule/)
 Useful links + Resources: 
 
 - Use cases for publishing data on the web from W3 [link](http://www.w3.org/TR/dwbp-ucr/)
