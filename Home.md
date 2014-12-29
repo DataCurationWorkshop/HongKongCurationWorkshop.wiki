@@ -7,6 +7,7 @@ Useful links + Resources:
 - Schema.org use case from NSIDC: http://tw.rpi.edu/web/node/3570
 - dataCite example: http://schema.datacite.org/meta/kernel-3/example/datacite-example-dataset-v3.0.xml
 - dataCite use case: http://rdm.c4dm.eecs.qmul.ac.uk/content/dspace-metadata-schemas-and-data-submission 
+- The trouble with triplets in Biodiversity (good example of prov problems in DC)[Link](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0114069)
 
 Open data lecture:
 - OKHD: http://opendatahk.com/working-groups/science/
@@ -35,3 +36,4 @@ Davis, H., & Vickery, J. (2007).
 
 Data librarianship
 - Datasets, a Shift in the Currency of Scholarly Communication: Implications for Library Collections and Acquisitions. Serials Review, 33(1), 26–32. doi:10.1016/j.serrev.2006.11.004
+
