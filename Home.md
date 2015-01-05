@@ -42,3 +42,6 @@ Davis, H., & Vickery, J. (2007).
 Data librarianship
 - Datasets, a Shift in the Currency of Scholarly Communication: Implications for Library Collections and Acquisitions. Serials Review, 33(1), 26–32. doi:10.1016/j.serrev.2006.11.004
 
+Digital preservation:
+- Capability assesment: http://www.dlib.org/dlib/march14/becker/03becker.html 
+- Lots of good content here: http://www.dlib.org/dlib/march14/becker/03becker.html
