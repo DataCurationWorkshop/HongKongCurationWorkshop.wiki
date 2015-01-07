@@ -13,6 +13,7 @@ Useful links + Resources:
 - dataCite use case: http://rdm.c4dm.eecs.qmul.ac.uk/content/dspace-metadata-schemas-and-data-submission 
 - The trouble with triplets in Biodiversity (good example of prov problems in DC)[Link](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0114069)
 - DOIs are not enough (Rod Page article) [Link](http://iphylo.blogspot.com/2014/05/dois-are-not-enough.html)
+- Research Data Curation Bibliography [link](http://digital-scholarship.org/rdcb/rdcb.htm)
 
 Open data lecture:
 - OKHD: http://opendatahk.com/working-groups/science/
