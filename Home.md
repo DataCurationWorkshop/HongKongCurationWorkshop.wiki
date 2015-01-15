@@ -16,6 +16,8 @@ Useful links + Resources:
 - Research Data Curation Bibliography [link](http://digital-scholarship.org/rdcb/rdcb.htm)
 - Cite Dynamic Data: http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6691588&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6691588
 - Why DOI's are limited in indexing: 
+- Data preparation guidelines are great thing to consult for understanding the expectations of publishers for reproducible research outputs: http://f1000research.com/for-authors/data-guidelines
+- 10 simple rules for caring for data: http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003542#pcbi-1003542-g001
 
 Open data lecture:
 - OKHD: http://opendatahk.com/working-groups/science/
