@@ -14,6 +14,8 @@ Useful links + Resources:
 - The trouble with triplets in Biodiversity (good example of prov problems in DC)[Link](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0114069)
 - DOIs are not enough (Rod Page article) [Link](http://iphylo.blogspot.com/2014/05/dois-are-not-enough.html)
 - Research Data Curation Bibliography [link](http://digital-scholarship.org/rdcb/rdcb.htm)
+- Cite Dynamic Data: http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6691588&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6691588
+- Why DOI's are limited in indexing: 
 
 Open data lecture:
 - OKHD: http://opendatahk.com/working-groups/science/
