@@ -18,6 +18,7 @@ Useful links + Resources:
 - Why DOI's are limited in indexing: 
 - Data preparation guidelines are great thing to consult for understanding the expectations of publishers for reproducible research outputs: http://f1000research.com/for-authors/data-guidelines
 - 10 simple rules for caring for data: http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003542#pcbi-1003542-g001
+- Open data mandates http://figshare.com/blog/2015_The_year_of_open_data_mandates/143
 
 Open data lecture:
 - OKHD: http://opendatahk.com/working-groups/science/
