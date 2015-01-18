@@ -14,3 +14,9 @@ Resources for day 2 metadata session:
 - Metadata Standards Crosswalk from Getty: http://www.getty.edu/research/publications/electronic_publications/intrometadata/crosswalks.html
 
 - OCLC "Metadata Schema Transformation Services" (crosswalking) http://www.oclc.org/research/activities/schematrans.html?urlm=160118
+
+- RDA Metadata Standards working group: https://rd-alliance.org/groups/metadata-standards-directory-working-group.html
+
+- Data at Risk inventory: http://www.ibiblio.org/data-at-risk/
+
+- Data at Risk Task Group: http://ils.unc.edu/~janeg/dartg/
