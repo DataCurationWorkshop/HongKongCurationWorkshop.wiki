@@ -6,3 +6,7 @@ Greeneberg's MODAL work
 
 - Willis, C., Greenberg, J., & White, H. (2012). Analysis and synthesis of metadata goals for scientific data. Journal of the American Society for Information Science. doi:10.1002/asi.22683 
 - Greenberg, J. (2005). Understanding Metadata and Metadata Schemes. Cataloging & Classification Quarterly, (January 2015), 37–41. doi:10.1300/J104v40n03 [link](http://www.tandfonline.com/doi/pdf/10.1300/J104v40n03_02)
+
+- Metadata schemas by discipline: http://www.dcc.ac.uk/resources/metadata-standards
+
+- Metadata guide from Aus. Data Services: http://www.dcc.ac.uk/resources/metadata-standards
