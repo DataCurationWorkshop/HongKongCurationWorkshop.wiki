@@ -29,3 +29,5 @@ Resources for day 2 metadata session:
 - Coursera Metadata course: https://www.coursera.org/course/metadata
 
 - HathiTrust Metadata (might be good as an applied example): http://www.hathitrust.org/bib_specifications
+
+- Nine questions to help you pick a schema (this is meh but it's someplace to start): https://journals.tdl.org/jodi/index.php/jodi/article/view/226/205
