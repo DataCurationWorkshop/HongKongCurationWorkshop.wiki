@@ -20,3 +20,5 @@ Resources for day 2 metadata session:
 - Data at Risk inventory: http://www.ibiblio.org/data-at-risk/
 
 - Data at Risk Task Group: http://ils.unc.edu/~janeg/dartg/
+
+- Coursera Metadata course: https://www.coursera.org/course/metadata
