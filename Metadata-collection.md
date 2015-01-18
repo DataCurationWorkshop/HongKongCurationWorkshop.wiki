@@ -10,3 +10,5 @@ Greeneberg's MODAL work
 - Metadata schemas by discipline: http://www.dcc.ac.uk/resources/metadata-standards
 
 - Metadata guide from Aus. Data Services: http://www.dcc.ac.uk/resources/metadata-standards
+
+- Good slides from DCMI webinar: http://www.niso.org/news/events/2012/dcmi/scientific_data/
