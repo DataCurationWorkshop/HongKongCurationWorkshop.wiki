@@ -12,3 +12,5 @@ Greeneberg's MODAL work
 - Metadata guide from Aus. Data Services: http://www.dcc.ac.uk/resources/metadata-standards
 
 - Good slides from DCMI webinar: http://www.niso.org/news/events/2012/dcmi/scientific_data/
+
+- Metadata Standards Crosswalk from Getty: http://www.getty.edu/research/publications/electronic_publications/intrometadata/crosswalks.html
