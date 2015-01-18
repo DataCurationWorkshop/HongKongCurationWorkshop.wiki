@@ -13,7 +13,8 @@ Resources for day 2 metadata session:
 
 - Metadata Standards Crosswalk from Getty: http://www.getty.edu/research/publications/electronic_publications/intrometadata/crosswalks.html
 
-- OCLC "Metadata Schema Transformation Services" (crosswalking) http://www.oclc.org/research/activities/schematrans.html?urlm=160118
+- OCLC "Metadata Schema Transformation Services" (crosswalking): http://www.oclc.org/research/activities/schematrans.html?urlm=160118
+- More on OCLC crosswalk repository: http://www.dlib.org/dlib/december04/godby/12godby.html
 
 - Marine Metadata Interoperability (crosswalk): https://marinemetadata.org/guides/mdatastandards/crosswalks
 
