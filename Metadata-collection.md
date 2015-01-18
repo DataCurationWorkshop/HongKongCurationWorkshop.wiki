@@ -15,6 +15,10 @@ Resources for day 2 metadata session:
 
 - OCLC "Metadata Schema Transformation Services" (crosswalking) http://www.oclc.org/research/activities/schematrans.html?urlm=160118
 
+- Marine Metadata Interoperability (crosswalk): https://marinemetadata.org/guides/mdatastandards/crosswalks
+
+- More crosswalks: http://www.ukoln.ac.uk/metadata/interoperability/
+
 - RDA Metadata Standards working group: https://rd-alliance.org/groups/metadata-standards-directory-working-group.html
 
 - Data at Risk inventory: http://www.ibiblio.org/data-at-risk/
@@ -22,3 +26,5 @@ Resources for day 2 metadata session:
 - Data at Risk Task Group: http://ils.unc.edu/~janeg/dartg/
 
 - Coursera Metadata course: https://www.coursera.org/course/metadata
+
+- HathiTrust Metadata (might be good as an applied example): http://www.hathitrust.org/bib_specifications
