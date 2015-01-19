@@ -1,5 +1,7 @@
 Stuff for JSD:
+
 -needs to foreground things like OAI-PMH and harvesting -- and the importance of machine readability
+-ask about USB sticks
 
 Resources for day 2 metadata session:
 
