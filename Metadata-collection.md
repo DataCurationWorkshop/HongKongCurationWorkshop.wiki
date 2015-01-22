@@ -36,3 +36,5 @@ Resources for day 2 metadata session:
 - Databib (not sure if this is the right place for it, but): http://www.jiscdigitalmedia.ac.uk/guide/putting-things-in-order-links-to-metadata-schemas-and-related-standards
 
 - Universe of metadata: http://www.dlib.indiana.edu/~jenlrile/metadatamap/seeingstandards.pdf
+
+- DPLA application profile: http://dp.la/info/developers/map/
