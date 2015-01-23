@@ -38,3 +38,5 @@ Resources for day 2 metadata session:
 - Universe of metadata: http://www.dlib.indiana.edu/~jenlrile/metadatamap/seeingstandards.pdf
 
 - DPLA application profile: http://dp.la/info/developers/map/
+
+- http://www.niso.org/news/events/2012/dcmi/scientific_data/#slides
