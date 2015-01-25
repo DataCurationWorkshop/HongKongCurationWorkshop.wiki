@@ -1,9 +1,9 @@
 Sun:
 
 * Case studies
-** Day 1 
-** Day 2 
-** Day 3
+* * Day 1 
+* * Day 2 
+* * Day 3
 * labs
 ** Day 1
 ** Day 2
